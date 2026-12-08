@@ -1,8 +1,9 @@
 import os
 import sys
-from pathlib import Path
-import pytest
 import tempfile
+from pathlib import Path
+
+import pytest
 
 # Add the app directory to the Python path
 app_dir = Path(__file__).parent / "app"
@@ -19,5 +20,3 @@ def temp_working_dir():
         os.makedirs("saves", exist_ok=True)
         yield tmpdir
         os.chdir(original_dir)
-
-
