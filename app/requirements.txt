@@ -1,5 +1,5 @@
 apprise==1.11.0
-requests==2.32.4
+requests==2.33.0
 urllib3==2.8.0
 PyYAML==6.0.2
 python-telegram-bot==21.6
